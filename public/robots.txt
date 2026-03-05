@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://2ko.co.uk
+
+# Sitemaps
+Sitemap: https://2ko.co.uk/sitemap.xml
